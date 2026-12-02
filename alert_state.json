@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-12-02",
   "state": {
     "AAPL": [
       "high:"
@@ -40,9 +40,6 @@
     "FAX": [
       "low:"
     ],
-    "FBTC": [
-      "low:"
-    ],
     "FIS": [
       "low:"
     ],
@@ -52,11 +49,13 @@
     "HE": [
       "low:"
     ],
+    "ICVT": [
+      "low:"
+    ],
     "INTC": [
       "high:"
     ],
     "MATX": [
-      "U&R:",
       "high:"
     ],
     "MRVL": [
@@ -104,6 +103,9 @@
     "TLTW": [
       "low:"
     ],
+    "UL": [
+      "low:"
+    ],
     "UNH": [
       "high:"
     ],
@@ -111,8 +113,7 @@
       "low:"
     ],
     "UVXY": [
-      "low:",
-      "down"
+      "low:"
     ],
     "VTRS": [
       "high:"
