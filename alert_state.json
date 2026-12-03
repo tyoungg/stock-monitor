@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "state": {
     "AAPL": [
       "high:"
@@ -17,7 +17,8 @@
       "high:"
     ],
     "BITI": [
-      "high:"
+      "high:",
+      "up"
     ],
     "BITO": [
       "high:"
@@ -38,6 +39,9 @@
       "high:"
     ],
     "FAX": [
+      "low:"
+    ],
+    "FBTC": [
       "low:"
     ],
     "FIS": [
@@ -64,12 +68,6 @@
     "NKE": [
       "low:"
     ],
-    "PBI": [
-      "high:"
-    ],
-    "PLUG": [
-      "low:"
-    ],
     "PSQ": [
       "low:"
     ],
@@ -80,6 +78,9 @@
       "high:"
     ],
     "REMX": [
+      "low:"
+    ],
+    "RF": [
       "low:"
     ],
     "SBUX": [
