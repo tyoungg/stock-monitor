@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-08",
   "state": {
     "AAPL": [
       "high:"
@@ -17,8 +17,7 @@
       "high:"
     ],
     "BITI": [
-      "high:",
-      "up"
+      "high:"
     ],
     "BITO": [
       "high:"
@@ -33,6 +32,7 @@
       "high:"
     ],
     "CTVA": [
+      "U&R:",
       "low:"
     ],
     "DIS": [
@@ -53,11 +53,18 @@
     "HE": [
       "low:"
     ],
+    "IBM": [
+      "high:"
+    ],
     "ICVT": [
+      "U&R:",
       "low:"
     ],
     "INTC": [
       "high:"
+    ],
+    "JPM": [
+      "U&R:"
     ],
     "MATX": [
       "high:"
@@ -70,6 +77,9 @@
     ],
     "PBI": [
       "high:"
+    ],
+    "PFF": [
+      "low:"
     ],
     "PLUG": [
       "low:"
@@ -87,6 +97,7 @@
       "low:"
     ],
     "RF": [
+      "U&R:",
       "low:"
     ],
     "SBUX": [
@@ -117,8 +128,7 @@
       "low:"
     ],
     "UVXY": [
-      "low:",
-      "up"
+      "low:"
     ],
     "VTRS": [
       "high:"
