@@ -1,10 +1,12 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "state": {
     "AAPL": [
+      "U&R:",
       "high:"
     ],
     "AG": [
+      "U&R:",
       "low:"
     ],
     "ALNY": [
@@ -14,6 +16,7 @@
       "high:"
     ],
     "BEN": [
+      "U&R:",
       "high:"
     ],
     "BITI": [
@@ -22,11 +25,17 @@
     "BITO": [
       "high:"
     ],
+    "BP": [
+      "U&R:"
+    ],
     "CAT": [
       "low:"
     ],
     "CBRL": [
       "high:"
+    ],
+    "^DJI": [
+      "U&R:"
     ],
     "CSCO": [
       "high:"
@@ -37,8 +46,10 @@
     "DIS": [
       "high:"
     ],
+    "ENOR": [
+      "U&R:"
+    ],
     "FAX": [
-      "U&R:",
       "low:"
     ],
     "FBTC": [
@@ -48,6 +59,7 @@
       "low:"
     ],
     "FIS": [
+      "U&R:",
       "low:"
     ],
     "GLD": [
@@ -59,6 +71,12 @@
     "ICVT": [
       "low:"
     ],
+    "IJR": [
+      "U&R:"
+    ],
+    "JPM": [
+      "U&R:"
+    ],
     "MATX": [
       "high:"
     ],
@@ -68,7 +86,15 @@
     "NKE": [
       "low:"
     ],
+    "OCSL": [
+      "U&R:",
+      "low:"
+    ],
+    "PBI": [
+      "U&R:"
+    ],
     "PFF": [
+      "U&R:",
       "low:"
     ],
     "PLUG": [
@@ -80,14 +106,15 @@
     "QID": [
       "high:"
     ],
+    "QQQ": [
+      "high:"
+    ],
     "REMX": [
       "low:"
     ],
     "RF": [
+      "U&R:",
       "low:"
-    ],
-    "SBUX": [
-      "high:"
     ],
     "SDIV": [
       "low:"
@@ -114,7 +141,8 @@
       "low:"
     ],
     "UVXY": [
-      "low:"
+      "low:",
+      "down"
     ],
     "VTRS": [
       "high:"
@@ -123,11 +151,23 @@
       "low:"
     ],
     "WU": [
+      "low:"
+    ],
+    "BX": [
+      "low:"
+    ],
+    "APO": [
+      "U&R:"
+    ],
+    "CG": [
       "U&R:",
       "low:"
     ],
-    "CG": [
-      "low:"
+    "NVDA": [
+      "U&R:"
+    ],
+    "MSFT": [
+      "U&R:"
     ]
   }
 }
