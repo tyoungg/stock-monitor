@@ -1,12 +1,10 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "state": {
     "AAPL": [
-      "U&R:",
       "high:"
     ],
     "AG": [
-      "U&R:",
       "low:"
     ],
     "ALNY": [
@@ -16,7 +14,6 @@
       "high:"
     ],
     "BEN": [
-      "U&R:",
       "high:"
     ],
     "BITI": [
@@ -25,29 +22,21 @@
     "BITO": [
       "high:"
     ],
-    "BP": [
-      "U&R:"
-    ],
     "CAT": [
       "low:"
     ],
     "CBRL": [
       "high:"
     ],
-    "^DJI": [
-      "U&R:"
-    ],
     "CSCO": [
       "high:"
     ],
     "CTVA": [
+      "U&R:",
       "low:"
     ],
     "DIS": [
       "high:"
-    ],
-    "ENOR": [
-      "U&R:"
     ],
     "FAX": [
       "low:"
@@ -55,11 +44,7 @@
     "FBTC": [
       "low:"
     ],
-    "FCX": [
-      "low:"
-    ],
     "FIS": [
-      "U&R:",
       "low:"
     ],
     "GLD": [
@@ -71,11 +56,8 @@
     "ICVT": [
       "low:"
     ],
-    "IJR": [
-      "U&R:"
-    ],
-    "JPM": [
-      "U&R:"
+    "INTC": [
+      "high:"
     ],
     "MATX": [
       "high:"
@@ -87,14 +69,9 @@
       "low:"
     ],
     "OCSL": [
-      "U&R:",
       "low:"
     ],
-    "PBI": [
-      "U&R:"
-    ],
     "PFF": [
-      "U&R:",
       "low:"
     ],
     "PLUG": [
@@ -113,14 +90,19 @@
       "low:"
     ],
     "RF": [
-      "U&R:",
       "low:"
+    ],
+    "SBUX": [
+      "high:"
     ],
     "SDIV": [
       "low:"
     ],
     "SLV": [
       "low:"
+    ],
+    "^SPX": [
+      "high:"
     ],
     "SQQQ": [
       "low:"
@@ -151,23 +133,11 @@
       "low:"
     ],
     "WU": [
-      "low:"
-    ],
-    "BX": [
-      "low:"
-    ],
-    "APO": [
-      "U&R:"
-    ],
-    "CG": [
       "U&R:",
       "low:"
     ],
-    "NVDA": [
-      "U&R:"
-    ],
-    "MSFT": [
-      "U&R:"
+    "CG": [
+      "low:"
     ]
   }
 }
