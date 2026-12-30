@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "state": {
     "AAPL": [
       "high:"
@@ -43,11 +43,11 @@
     "FBTC": [
       "low:"
     ],
-    "FIS": [
+    "FCX": [
       "low:"
     ],
-    "GE": [
-      "high:"
+    "FIS": [
+      "low:"
     ],
     "GLD": [
       "low:"
@@ -71,6 +71,12 @@
       "high:"
     ],
     "NKE": [
+      "low:"
+    ],
+    "OCSL": [
+      "low:"
+    ],
+    "PFF": [
       "low:"
     ],
     "PLUG": [
@@ -125,7 +131,6 @@
       "low:"
     ],
     "UVXY": [
-      "U&R:",
       "low:"
     ],
     "VTRS": [
